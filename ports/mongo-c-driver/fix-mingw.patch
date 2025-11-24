@@ -31,7 +31,7 @@ index 096e0f9..62eca88 100644
 -#include <Windows.h>
 -#include <WinDNS.h>
 +#include <windows.h>
-+#include <winDNS.h>
++#include <windns.h>
  #include <ws2tcpip.h>
  #else
  #if defined(MONGOC_HAVE_RES_NSEARCH) || defined(MONGOC_HAVE_RES_SEARCH)
